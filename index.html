@@ -795,8 +795,8 @@ const VIAGENS = [
    - video: link de vídeo do cliente, opcional (YouTube, Reels, .mp4)
    Depoimentos sem nome e sem texto aparecem como espaço reservado. */
 const DEPOIMENTOS = [
-  {nome:"", viagem:"", texto:"", foto:"assets/depoimento-1.jpg", print:"", video:"assets/depoimento-1.mp4", vertical:true},
-  {nome:"", viagem:"", texto:"", foto:"assets/depoimento-2.jpg", print:"", video:"assets/depoimento-2.mp4", vertical:true}
+  {nome:"Romulo Duque", viagem:"", texto:"", foto:"assets/depoimento-1.jpg", print:"", video:"assets/depoimento-1.mp4", vertical:true},
+  {nome:"Heliomar Venancio", viagem:"", texto:"", foto:"assets/depoimento-2.jpg", print:"", video:"assets/depoimento-2.mp4", vertical:true}
   // para adicionar mais, copie uma linha acima e preencha
 ];
 
@@ -974,7 +974,7 @@ testiGrid.innerHTML = DEPOIMENTOS.map((d,i)=>{
       ${d.texto?`<p class="testi-text">${esc(d.texto)}</p>`:""}
       ${d.print?`<div class="testi-print" data-img="${esc(d.print)}"><img src="${esc(d.print)}" alt="Feedback de ${esc(d.nome)}" loading="lazy"></div>`:""}
       <div class="testi-who"><div class="testi-avatar">${ini}${d.foto?`<img src="${esc(d.foto)}" alt="" onerror="this.remove()">`:""}</div>
-        <div><strong>${esc(d.nome||"Cliente")}</strong><small>Cliente TZ Viagens</small></div></div>
+        <div><strong>${esc(d.nome||"Cliente")}</strong></div></div>
     </article>`;
 }).join("");
 function openTesti(t){
