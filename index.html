@@ -1,0 +1,1056 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uliane Martinez | TZ Viagens</title>
+<meta name="description" content="Uliane Martinez, TZ Viagens: 47 países conhecidos, 2x Destaque Excelência da rede e criadora do Protocolo CORE™. Roteiros nacionais e internacionais: Noronha, Jalapão, Europa, Turquia, Egito e Dubai, Sudeste Asiático e Japão.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#E3141B; --red-dark:#B50E14; --red-soft:#FDECEC;
+  --ink:#1B1B1F; --muted:#5E5E66; --line:#ECECEF;
+  --bg:#FFFFFF; --bg-alt:#FAF7F6;
+  --radius:20px;
+  --shadow:0 18px 50px -20px rgba(27,27,31,.25);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.1;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,4.2vw,3rem)}
+em.r{font-style:italic;color:var(--red)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--red)}
+.lead{font-size:1.08rem;color:var(--muted);max-width:620px}
+section{padding:96px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:999px;font-weight:700;font-size:1rem;border:2px solid transparent;cursor:pointer;transition:.2s;font-family:inherit}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 12px 30px -10px rgba(227,20,27,.6)}
+.btn-red:hover{background:var(--red-dark);transform:translateY(-2px)}
+.btn-ghost{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-ghost:hover{background:var(--ink);color:#fff}
+.btn-white{background:#fff;color:var(--red)}
+.btn-white:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.brand{display:flex;align-items:center;gap:14px}
+.logo-badge{display:grid;place-items:center;background:var(--ink);border-radius:14px;padding:7px 12px}
+.brand img{height:46px;width:auto}
+.brand-txt{border-left:1px solid var(--line);padding-left:14px;line-height:1.2}
+.brand-txt strong{display:block;font-size:.95rem}
+.brand-txt span{font-size:.78rem;color:var(--muted)}
+.nav-links{display:flex;gap:28px;font-weight:600;font-size:.92rem}
+.nav-links a:hover{color:var(--red)}
+.nav .btn{padding:12px 20px;font-size:.9rem}
+
+/* hero */
+.hero{padding:72px 0 88px;background:radial-gradient(1200px 500px at 85% -10%,var(--red-soft),transparent 60%)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,5.6vw,4.4rem);margin:18px 0 22px}
+.hero .lead{margin-bottom:34px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.trust{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 24px;margin-top:42px;max-width:540px}
+.trust div{display:flex;gap:10px;align-items:flex-start;font-size:.92rem;font-weight:600}
+.trust svg{flex:none;width:20px;height:20px;color:var(--red);margin-top:2px}
+.hero-photo{position:relative}
+.photo-frame{aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:linear-gradient(160deg,var(--red),#7a0a0e);box-shadow:var(--shadow);position:relative}
+.photo-frame img{width:100%;height:100%;object-fit:cover}
+.ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#fff;padding:24px;font-size:.9rem;opacity:.9}
+.ph b{display:block;font-family:"DM Serif Display",serif;font-size:1.6rem;font-weight:400;margin-bottom:6px}
+.badge-float{position:absolute;z-index:3;left:-28px;bottom:36px;background:#fff;border-radius:18px;padding:16px 20px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:center;max-width:270px}
+.badge-float .dot{width:44px;height:44px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;flex:none}
+.badge-float small{display:block;color:var(--muted);font-size:.78rem}
+.badge-float strong{font-size:.95rem;line-height:1.25;display:block}
+
+/* qualifier */
+.qualify{background:var(--ink);color:#fff;padding:72px 0}
+.qualify .eyebrow{color:#ff6a6f}.qualify .eyebrow::before{background:#ff6a6f}
+.q-head{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:32px}
+.q-head h2{max-width:620px;margin-top:12px}
+.q-head p{color:#b9b9c2;max-width:380px}
+.chips{display:flex;gap:12px;flex-wrap:wrap}
+.chip{padding:14px 22px;border-radius:999px;border:1.5px solid #3a3a42;background:transparent;color:#fff;font:600 .95rem Manrope,sans-serif;cursor:pointer;transition:.2s}
+.chip:hover{border-color:#fff}
+.chip.active{background:var(--red);border-color:var(--red)}
+.chip small{display:block;font-weight:500;font-size:.72rem;opacity:.7}
+
+/* experiences */
+.exp-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.exp-head h2{margin-top:12px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter{padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font:600 .85rem Manrope,sans-serif;cursor:pointer;color:var(--muted)}
+.filter.active{background:var(--red-soft);border-color:var(--red);color:var(--red)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:28px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card.hide{display:none}
+.media{position:relative;aspect-ratio:16/10;background-size:cover;overflow:hidden;cursor:pointer;color:#fff}
+.media .cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.media.has-video{aspect-ratio:4/5}
+.expand{position:absolute;top:14px;right:14px;z-index:3;width:38px;height:38px;border-radius:50%;background:rgba(0,0,0,.4);backdrop-filter:blur(6px);display:grid;place-items:center;color:#fff;transition:.2s}
+.expand svg{width:18px;height:18px}
+.media:hover .expand{background:var(--red);transform:scale(1.1)}
+.media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.65))}
+.media-title{position:absolute;left:20px;bottom:16px;right:20px;z-index:2}
+.media-title small{font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.9}
+.media-title h3{font-size:1.75rem}
+.play{position:absolute;top:44%;left:50%;transform:translate(-50%,-50%);white-space:nowrap;z-index:2;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.95);color:var(--ink);border-radius:999px;padding:7px 14px 7px 8px;font-size:.78rem;font-weight:700}
+.play i{width:26px;height:26px;border-radius:50%;background:var(--red);display:grid;place-items:center}
+.play i svg{width:11px;height:11px;fill:#fff;margin-left:2px}
+.play.soon{background:rgba(0,0,0,.45);color:#fff}
+.play.soon i{background:rgba(255,255,255,.25)}
+.tagrow{position:absolute;top:16px;left:16px;z-index:2;display:flex;gap:6px;flex-wrap:wrap}
+.tag{background:var(--red);color:#fff;font-size:.7rem;font-weight:700;padding:5px 10px;border-radius:999px;letter-spacing:.03em}
+.card-body{padding:22px 22px 24px;display:flex;flex-direction:column;gap:16px;flex:1}
+.meta{display:flex;gap:16px;flex-wrap:wrap;font-size:.83rem;color:var(--muted);font-weight:600}
+.meta span{display:flex;align-items:center;gap:6px}
+.meta svg{width:16px;height:16px;color:var(--red)}
+.desc{color:var(--muted);font-size:.95rem}
+.incl{list-style:none;display:grid;gap:6px;font-size:.9rem}
+.incl li{display:flex;gap:8px}
+.incl li::before{content:"";flex:none;width:16px;height:16px;margin-top:4px;border-radius:50%;background:var(--red-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E3141B' stroke-width='3.5'%3E%3Cpath d='M5 12l5 5L19 7'/%3E%3C/svg%3E") center/10px no-repeat}
+.tip{background:var(--bg-alt);border-left:3px solid var(--red);border-radius:0 12px 12px 0;padding:14px 16px;font-size:.88rem}
+.tip b{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:4px}
+.invest{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;border-top:1px dashed var(--line);flex-wrap:wrap}
+.invest small{display:block;font-size:.72rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.invest strong{font-size:1.05rem}
+.invest .btn{padding:12px 18px;font-size:.88rem}
+.empty{display:none;text-align:center;padding:40px;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* method */
+.method{background:var(--bg-alt)}
+.core-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap}
+.core-word{display:flex;gap:8px}
+.core-word span{width:64px;height:64px;border-radius:16px;background:var(--red);color:#fff;display:grid;place-items:center;font-family:"DM Serif Display",serif;font-size:2.2rem;animation:coreBeat 4s infinite}
+.core-word span:nth-child(2){animation-delay:.25s}.core-word span:nth-child(3){animation-delay:.5s}.core-word span:nth-child(4){animation-delay:.75s}
+@keyframes coreBeat{0%,20%,100%{transform:none;background:var(--red)}10%{transform:translateY(-8px);background:var(--red-dark)}}
+.core-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:48px;position:relative}
+.core-grid::before{content:"";position:absolute;top:58px;left:8%;right:8%;height:2px;background:repeating-linear-gradient(90deg,var(--red) 0 8px,transparent 8px 16px);opacity:.35}
+.core-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;position:relative;transition:transform .3s,box-shadow .3s,border-color .3s}
+.core-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--red)}
+.core-grid .core-card:nth-child(2){transition-delay:.1s}.core-grid .core-card:nth-child(3){transition-delay:.2s}.core-grid .core-card:nth-child(4){transition-delay:.3s}
+.core-top{display:flex;align-items:center;gap:14px}
+.core-letter{flex:none;width:64px;height:64px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-family:"DM Serif Display",serif;font-size:2.2rem;box-shadow:0 0 0 6px var(--red-soft)}
+.core-top small{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.core-top h3{font-size:1.45rem}
+.core-promise{font-weight:700;margin:18px 0 12px;font-size:1rem;line-height:1.4}
+.core-list{list-style:none;display:grid;gap:8px;font-size:.9rem;color:var(--muted)}
+.core-list li{display:flex;gap:8px}
+.core-list li::before{content:"";flex:none;width:16px;height:16px;margin-top:3px;border-radius:50%;background:var(--red-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E3141B' stroke-width='3.5'%3E%3Cpath d='M5 12l5 5L19 7'/%3E%3C/svg%3E") center/10px no-repeat}
+.core-band{margin-top:28px;background:var(--ink);color:#fff;border-radius:var(--radius);padding:24px 28px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.core-band-ico{width:48px;height:48px;border-radius:50%;background:var(--red);display:grid;place-items:center;flex:none}
+.core-band-ico svg{width:22px;height:22px}
+.core-band strong{display:block;font-size:1.15rem}
+.core-band span{color:#b9b9c2;font-size:.92rem}
+.core-band .btn{margin-left:auto}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:48px}
+.step{background:#fff;border-radius:var(--radius);padding:28px 24px;border:1px solid var(--line)}
+.step .n{font-family:"DM Serif Display",serif;font-size:2.6rem;color:var(--red);line-height:1}
+.step h3{font-size:1.3rem;margin:14px 0 8px}
+.step p{color:var(--muted);font-size:.93rem}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+.about .photo-frame{aspect-ratio:1/1.1}
+.photo-frame img{position:absolute;inset:0;z-index:1;object-position:center top}
+.about h2{margin:14px 0 22px}
+.about-text p{color:var(--muted);margin-bottom:16px;font-size:1.02rem}
+.about-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:24px}
+.about-stats div{background:var(--red-soft);border-radius:16px;padding:16px 14px}
+.about-stats strong{display:block;font-family:"DM Serif Display",serif;font-weight:400;font-size:2.2rem;line-height:1;color:var(--red)}
+.about-stats span{font-size:.8rem;font-weight:700;color:var(--ink);line-height:1.3;display:block;margin-top:6px}
+.about-quote{font-family:"DM Serif Display",serif;font-size:1.6rem!important;color:var(--ink)!important;border-left:3px solid var(--red);padding-left:16px;line-height:1.25;margin-top:8px}
+.sign{font-family:"DM Serif Display",serif;font-style:italic;font-size:1.8rem;color:var(--red);margin-top:8px}
+.pillars{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.pillars span{background:var(--red-soft);color:var(--red-dark);font-weight:700;font-size:.85rem;padding:8px 14px;border-radius:999px}
+
+/* instagram */
+.insta{background:var(--bg-alt)}
+.insta-head{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-bottom:32px}
+.insta-handle{display:flex;align-items:center;gap:16px}
+.insta-avatar{width:72px;height:72px;border-radius:50%;padding:3px;background:linear-gradient(45deg,#f9a825,var(--red),#c2185b)}
+.insta-avatar div{width:100%;height:100%;border-radius:50%;border:3px solid #fff;background:var(--red) center/cover;display:grid;place-items:center;color:#fff;font-family:"DM Serif Display",serif;font-size:1.6rem;overflow:hidden}
+.insta-avatar img{width:100%;height:100%;object-fit:cover}
+.insta-handle h3{font-family:Manrope,sans-serif;font-weight:800;font-size:1.15rem}
+.insta-handle p{color:var(--muted);font-size:.9rem}
+.insta-title{margin-bottom:28px}
+.insta-title h2{margin-top:12px}
+.insta-title p{color:var(--muted);max-width:560px;margin-top:10px}
+.carousel{position:relative}
+.ig-track{display:flex;align-items:flex-start;gap:20px;overflow-x:auto;padding:4px 4px 20px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.ig-track::-webkit-scrollbar{display:none}
+.ig-item{flex:0 0 340px;transition:transform .3s,box-shadow .3s;min-height:460px;background:#fff;border-radius:16px;border:1px solid var(--line);overflow:hidden;position:relative}
+.ig-item .instagram-media{position:relative;z-index:1;background:#fff!important;margin:0!important;min-width:0!important;max-width:100%!important;width:100%!important;border:0!important;box-shadow:none!important;border-radius:0!important}
+.ig-loading{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:var(--red);font-weight:700;font-size:.85rem;padding:20px}
+.ig-loading a{display:block;margin-top:8px;text-decoration:underline}
+.car-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:48px;height:48px;border-radius:50%;border:none;background:var(--red);color:#fff;font-size:1.4rem;cursor:pointer;box-shadow:var(--shadow)}
+.car-btn.prev{left:-20px}.car-btn.next{right:-20px}
+.car-btn:hover{background:var(--red-dark)}
+.insta-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.insta-grid a{aspect-ratio:1;border-radius:14px;overflow:hidden;position:relative;background:linear-gradient(135deg,#f6d5d6,#fbeaea)}
+.insta-grid img{width:100%;height:100%;object-fit:cover;transition:.3s}
+.insta-grid a:hover img{transform:scale(1.06)}
+.insta-grid .ph{color:var(--red);font-size:.75rem;font-weight:700}
+
+/* form */
+.cta-sec{background:linear-gradient(135deg,var(--red),var(--red-dark));color:#fff;position:relative;overflow:hidden}
+.cta-sec::before{content:"";position:absolute;width:600px;height:600px;border-radius:50%;border:80px solid rgba(255,255,255,.06);right:-200px;top:-200px}
+.cta-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start;position:relative}
+.cta-sec .eyebrow{color:#fff}.cta-sec .eyebrow::before{background:#fff}
+.cta-sec h2{margin:14px 0 18px}
+.cta-sec .lead{color:rgba(255,255,255,.85)}
+.cta-list{list-style:none;margin-top:28px;display:grid;gap:12px;font-weight:600}
+.cta-list li{display:flex;gap:10px}
+.cta-list li::before{content:"✓";width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center;font-size:.8rem;flex:none}
+form{background:#fff;color:var(--ink);border-radius:24px;padding:32px;box-shadow:0 30px 60px -20px rgba(0,0,0,.35)}
+.progress{display:flex;gap:6px;margin-bottom:24px}
+.progress span{flex:1;height:5px;border-radius:5px;background:var(--line);transition:.3s}
+.progress span.on{background:var(--red)}
+.fstep{display:none}
+.fstep.on{display:block;animation:fade .35s}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.fstep h3{font-family:Manrope,sans-serif;font-weight:800;font-size:1.2rem;margin-bottom:4px}
+.fstep > p{color:var(--muted);font-size:.9rem;margin-bottom:18px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt span{display:block;border:1.5px solid var(--line);border-radius:14px;padding:13px 14px;font-weight:600;font-size:.92rem;cursor:pointer;transition:.15s;height:100%}
+.opt span small{display:block;font-weight:500;color:var(--muted);font-size:.76rem}
+.opt input:checked + span{border-color:var(--red);background:var(--red-soft);color:var(--red-dark)}
+.opt input:focus-visible + span{outline:2px solid var(--red);outline-offset:2px}
+.field{display:grid;gap:6px;margin-bottom:14px}
+.field label{font-size:.85rem;font-weight:700}
+.field input,.field textarea,.field select{font:500 1rem Manrope,sans-serif;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;width:100%;background:#fff;color:var(--ink)}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--red)}
+.fnav{display:flex;justify-content:space-between;gap:12px;margin-top:22px}
+.fnav .btn{padding:14px 22px}
+.back{background:none;border:none;font:600 .92rem Manrope,sans-serif;color:var(--muted);cursor:pointer}
+.err{color:var(--red);font-size:.85rem;font-weight:600;margin-top:10px;min-height:1.2em}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font-weight:700;font-size:1.05rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--red);font-size:1.5rem;line-height:1;transition:.2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin-top:10px}
+
+footer{background:var(--ink);color:#c9c9d1;padding:56px 0 32px;font-size:.9rem}
+.foot{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:center}
+.foot-logo{padding:0}
+.foot-logo img{height:64px}
+.foot a:hover{color:#fff}
+.disclaimer{border-top:1px solid #33333b;margin-top:32px;padding-top:24px;font-size:.8rem;color:#8d8d96}
+
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px -6px rgba(0,0,0,.4);transition:.2s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:100;background:rgba(10,10,12,.85);display:none;place-items:center;padding:16px}
+.modal.on{display:grid}
+.modal-box{width:min(960px,100%);position:relative}
+.modal-box .vid{aspect-ratio:16/9;background:#000;border-radius:16px;overflow:hidden}
+.modal-box .vid.vertical{aspect-ratio:9/16;max-height:82vh;margin-inline:auto;width:auto}
+.modal-box iframe,.modal-box video{width:100%;height:100%;border:0;display:block}
+.modal-close{position:absolute;top:-48px;right:0;background:#fff;border:none;width:40px;height:40px;border-radius:50%;font-size:1.4rem;cursor:pointer}
+.modal-soon{background:#fff;border-radius:20px;padding:40px;text-align:center;max-width:460px;margin-inline:auto}
+.modal-soon h3{font-size:1.8rem;margin-bottom:10px}
+.modal-soon p{color:var(--muted);margin-bottom:22px}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+
+/* ---- animações ---- */
+.ig-item:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.ticker{background:var(--red);color:#fff;overflow:hidden;padding:16px 0;white-space:nowrap}
+.ticker-in{display:inline-flex;gap:40px;animation:tick 40s linear infinite;font-family:"DM Serif Display",serif;font-size:1.5rem}
+.ticker-in span{display:inline-flex;align-items:center;gap:40px}
+.ticker-in span::after{content:"✦";font-size:.9rem;opacity:.7}
+@keyframes tick{to{transform:translateX(-50%)}}
+.hero h1,.hero .lead,.hero-ctas,.trust,.hero .eyebrow{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .eyebrow{animation-delay:.05s}.hero h1{animation-delay:.15s}.hero .lead{animation-delay:.3s}.hero-ctas{animation-delay:.45s}.trust{animation-delay:.6s}
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.hero-photo .photo-frame{animation:pop 1.1s cubic-bezier(.2,.7,.2,1) .2s both}
+@keyframes pop{from{opacity:0;transform:scale(.94) rotate(-1.5deg)}to{opacity:1;transform:none}}
+.hero-photo .photo-frame img{animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1.08)}}
+.badge-float{animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.hero .btn-red svg{transition:transform .25s}.hero .btn-red:hover svg{transform:translateX(5px)}
+.grid .card.reveal:nth-child(3n+2){transition-delay:.12s}.grid .card.reveal:nth-child(3n+3){transition-delay:.24s}
+.steps .step:nth-child(2){transition-delay:.1s}.steps .step:nth-child(3){transition-delay:.2s}.steps .step:nth-child(4){transition-delay:.3s}
+.step{transition:transform .3s,box-shadow .3s}.step:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.media .cover{transition:transform .8s}.card:hover .media .cover{transform:scale(1.06)}
+.play i{animation:ring 2.4s infinite}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(227,20,27,.55)}70%,100%{box-shadow:0 0 0 12px rgba(227,20,27,0)}}
+.wa-float::before{content:"";position:absolute;inset:0;border-radius:50%;background:#25D366;animation:wa 2s infinite;z-index:-1}
+@keyframes wa{to{transform:scale(1.7);opacity:0}}
+.cta-sec::before{animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.insta-avatar{animation:spin 8s linear infinite}.insta-avatar div{animation:spin 8s linear infinite reverse}
+.testi-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.testi-side{max-width:400px;display:grid;gap:16px;justify-items:start}
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,360px));justify-content:center;gap:24px}
+.testi-card:has(.testi-video)::before{display:none}
+.testi-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;display:flex;flex-direction:column;gap:18px;position:relative;transition:transform .3s,box-shadow .3s}
+.testi-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.testi-card::before{content:"\201C";position:absolute;top:6px;right:22px;font-family:"DM Serif Display",serif;font-size:5.5rem;line-height:1;color:var(--red-soft)}
+.testi-grid .testi-card:nth-child(3n+2){transition-delay:.1s}.testi-grid .testi-card:nth-child(3n+3){transition-delay:.2s}
+.testi-trip{align-self:flex-start;background:var(--red);color:#fff;font-size:.72rem;font-weight:700;padding:5px 12px;border-radius:999px;letter-spacing:.03em;position:relative}
+.testi-text{font-size:1rem;line-height:1.65;position:relative}
+.testi-print{border-radius:14px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in}
+.testi-print img{width:100%;max-height:340px;object-fit:cover;object-position:top}
+.testi-video{position:relative;aspect-ratio:16/10;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,var(--red),#7a0a0e);cursor:pointer;display:grid;place-items:center;color:#fff;font-weight:700;font-size:.9rem}
+.testi-video img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.testi-video.tall{aspect-ratio:4/5}
+.testi-video span{position:absolute!important;left:50%;bottom:18px;transform:translateX(-50%);white-space:nowrap}
+.testi-video span{position:relative;display:flex;align-items:center;gap:8px;background:rgba(0,0,0,.45);padding:8px 14px 8px 8px;border-radius:999px}
+.testi-video i{width:28px;height:28px;border-radius:50%;background:var(--red);display:grid;place-items:center;animation:ring 2.4s infinite}
+.testi-video i svg{width:11px;height:11px;fill:#fff;margin-left:2px}
+.testi-who{display:flex;align-items:center;gap:12px;margin-top:auto;padding-top:16px;border-top:1px dashed var(--line)}
+.testi-avatar{width:48px;height:48px;border-radius:50%;background:var(--red-soft);color:var(--red);display:grid;place-items:center;font-family:"DM Serif Display",serif;font-size:1.3rem;overflow:hidden;flex:none;position:relative}
+.testi-avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.testi-who strong{display:block;font-size:.95rem}
+.testi-who small{color:var(--muted);font-size:.8rem}
+.testi-card.empty-slot{border:1.5px dashed #f3b4b6;background:#fffafa}
+.testi-card.empty-slot .testi-text{color:var(--muted);font-style:italic}
+.modal-box img.zoom{max-height:85vh;width:auto;margin-inline:auto;border-radius:16px}
+@media (max-width:980px){
+  .testi-grid{display:flex;justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:none}
+  .testi-grid::-webkit-scrollbar{display:none}
+  .testi-card{flex:0 0 min(320px,85%);scroll-snap-align:start}
+  .core-grid{grid-template-columns:1fr 1fr}.core-grid::before{display:none}
+  .core-band .btn{margin-left:0}
+  .hero-grid,.about-grid,.cta-grid,.faq-grid{grid-template-columns:1fr;gap:40px}
+  .steps{grid-template-columns:1fr 1fr}
+  .nav-links{display:none}
+  .insta-grid{grid-template-columns:repeat(3,1fr)}
+  .car-btn{display:none}
+  .ig-item{flex-basis:300px}
+  .badge-float{left:12px}
+  .hero-photo{max-width:440px}
+}
+@media (max-width:600px){
+  .core-grid{grid-template-columns:1fr}
+  .core-word span{width:52px;height:52px;font-size:1.8rem}
+  .core-band .btn{width:100%}
+  section{padding:68px 0}
+  .brand-txt{display:none}
+  .brand img{height:40px}
+  .grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .trust{grid-template-columns:1fr}
+  .opts{grid-template-columns:1fr}
+  form{padding:24px 20px}
+  .hero-ctas .btn{width:100%}
+  .chip{flex:1 1 calc(50% - 12px);padding:12px 14px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="brand">
+      <span class="logo-badge"><img src="assets/logo-tz.png" alt="TZ Viagens"></span>
+      <div class="brand-txt"><strong>Uliane Martinez</strong><span>Consultora de viagens</span></div>
+    </a>
+    <nav class="nav-links">
+      <a href="#experiencias">Experiências</a>
+      <a href="#protocolo-core">Protocolo CORE</a>
+      <a href="#sobre">Sobre a Uliane</a>
+      <a href="#pelo-mundo">Pelo mundo</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a href="#planejar" class="btn btn-red">Planejar minha viagem</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <span class="eyebrow">Uliane Martinez · TZ Viagens</span>
+      <h1>A viagem certa começa com <em class="r">quem entende</em> do caminho.</h1>
+      <p class="lead">Eu monto cada roteiro a partir do que você quer viver e de quanto faz sentido investir. Você me conta o sonho, eu cuido dos detalhes, das melhores datas e das condições de pagamento.</p>
+      <div class="hero-ctas">
+        <a href="#investimento" class="btn btn-red">Descobrir minha viagem ideal
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#experiencias" class="btn btn-ghost">Ver experiências</a>
+      </div>
+      <div class="trust">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Atendimento pessoal, do primeiro contato à volta</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg>Parcelamento facilitado em até 10x</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg>A segurança da rede TZ Viagens</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>Suporte antes, durante e depois da viagem</div>
+      </div>
+    </div>
+    <div class="hero-photo reveal">
+      <div class="photo-frame">
+        <!-- TROQUE: coloque a foto da Uliane em assets/uliane-hero.jpg -->
+        <img src="assets/uliane-hero.jpg" alt="Uliane Martinez, consultora TZ Viagens" onerror="this.remove()">
+        <div class="ph"><div><b>Foto da Uliane</b>assets/uliane-hero.jpg</div></div>
+      </div>
+      <div class="badge-float">
+        <div class="dot"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M2 16l20-8-9 13-2-6z"/></svg></div>
+        <div><small>Curadoria de</small><strong>Viagens pelo mundo</strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-in" id="tickerIn"></div></div>
+
+<!-- QUALIFICAÇÃO POR INVESTIMENTO -->
+<section class="qualify" id="investimento">
+  <div class="wrap">
+    <div class="q-head">
+      <div>
+        <span class="eyebrow">Passo 1</span>
+        <h2>Quanto você pretende investir por pessoa?</h2>
+      </div>
+      <p>Escolha uma faixa e eu mostro só as experiências que cabem no seu planejamento.</p>
+    </div>
+    <div class="chips" id="chips">
+      <button class="chip active" data-min="0" data-max="999999">Todas<small>ver tudo</small></button>
+      <button class="chip" data-min="0" data-max="7000">Até R$ 7 mil<small>por pessoa</small></button>
+      <button class="chip" data-min="7000" data-max="15000">R$ 7 a 15 mil<small>por pessoa</small></button>
+      <button class="chip" data-min="15000" data-max="20000">R$ 15 a 20 mil<small>por pessoa</small></button>
+      <button class="chip" data-min="20000" data-max="999999">Acima de R$ 20 mil<small>por pessoa</small></button>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIÊNCIAS -->
+<section id="experiencias">
+  <div class="wrap">
+    <div class="exp-head">
+      <div>
+        <span class="eyebrow">Experiências selecionadas</span>
+        <h2>Roteiros que eu <em class="r">indico</em> de olhos fechados</h2>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-cat="all">Todos</button>
+        <button class="filter" data-cat="nacional">Brasil</button>
+        <button class="filter" data-cat="internacional">Internacional</button>
+        <button class="filter" data-cat="europa">Europa</button>
+        <button class="filter" data-cat="oriente">Oriente e Ásia</button>
+        <button class="filter" data-cat="guia">Circuito com guia</button>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty">Nenhuma experiência nesta combinação ainda. <a href="#planejar" style="color:var(--red);font-weight:700">Me conta o que você procura</a> que eu monto uma sob medida.</div>
+  </div>
+</section>
+
+<!-- PROTOCOLO CORE -->
+<section class="method" id="protocolo-core">
+  <div class="wrap">
+    <div class="core-head">
+      <div>
+        <span class="eyebrow">Método autoral de atendimento</span>
+        <h2 style="margin-top:12px">Protocolo <em class="r">CORE</em>™</h2>
+        <p class="lead" style="margin-top:14px">O jeito que eu criei para cuidar da sua viagem do primeiro contato até a volta para casa. São 4 etapas, e em todas elas quem faz o trabalho pesado sou eu.</p>
+      </div>
+      <div class="core-word" aria-hidden="true"><span>C</span><span>O</span><span>R</span><span>E</span></div>
+    </div>
+    <div class="core-grid">
+      <article class="core-card reveal">
+        <div class="core-top"><span class="core-letter">C</span><div><small>O diagnóstico</small><h3>Compreensão</h3></div></div>
+        <p class="core-promise">Antes de falar em destino, eu entendo você.</p>
+        <ul class="core-list"><li>Quanto você quer investir</li><li>Se prefere um ritmo tranquilo ou intenso</li><li>Quando você pode viajar</li><li>O que é inegociável: conforto, categoria e estilo</li></ul>
+      </article>
+      <article class="core-card reveal">
+        <div class="core-top"><span class="core-letter">O</span><div><small>O planejamento</small><h3>Otimização</h3></div></div>
+        <p class="core-promise">Eu desenho o roteiro mais inteligente para você.</p>
+        <ul class="core-list"><li>Melhores voos, conexões e deslocamentos</li><li>O tempo certo em cada cidade</li><li>Só fornecedores confiáveis e seguros</li><li>Um plano real, que cabe no seu tempo</li></ul>
+      </article>
+      <article class="core-card reveal">
+        <div class="core-top"><span class="core-letter">R</span><div><small>A gestão</small><h3>Responsabilidade</h3></div></div>
+        <p class="core-promise">Você aprova. Todo o resto fica comigo.</p>
+        <ul class="core-list"><li>Pagamentos e reservas conferidos</li><li>Vouchers emitidos e organizados</li><li>Compras antecipadas no momento certo</li><li>Documentos, vistos e vacinas validados</li></ul>
+      </article>
+      <article class="core-card reveal">
+        <div class="core-top"><span class="core-letter">E</span><div><small>O suporte</small><h3>Experiência</h3></div></div>
+        <p class="core-promise">Durante a viagem, você nunca fica sozinho.</p>
+        <ul class="core-list"><li>Um único contato para tudo</li><li>Imprevistos resolvidos com rapidez</li><li>Ajustes de horários quando precisar</li><li>Suporte do check-in ao retorno</li></ul>
+      </article>
+    </div>
+    <div class="core-band reveal">
+      <div class="core-band-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L19 7"/></svg></div>
+      <div><strong>Sua única tarefa: aprovar e aproveitar.</strong><span>A burocracia, o controle e o acompanhamento ficam comigo.</span></div>
+      <a href="#planejar" class="btn btn-white">Começar pelo diagnóstico</a>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="about" id="sobre">
+  <div class="wrap about-grid">
+    <div class="photo-frame reveal">
+      <!-- TROQUE: assets/uliane-sobre.jpg -->
+      <img src="assets/uliane-sobre.jpg" alt="Uliane Martinez" onerror="this.remove()">
+      <div class="ph"><div><b>Foto da Uliane</b>assets/uliane-sobre.jpg</div></div>
+    </div>
+    <div class="about-text reveal">
+      <span class="eyebrow">Quem vai cuidar da sua viagem</span>
+      <h2>Muito prazer, eu sou <em class="r">Uliane Martinez</em></h2>
+      <!-- ===== TEXTO SOBRE A ULIANE ===== -->
+      <div class="about-stats">
+        <div><strong>47</strong><span>países conhecidos</span></div>
+        <div><strong>+10</strong><span>anos como engenheira civil</span></div>
+        <div><strong>2x</strong><span>Destaque Excelência TZ Viagens</span></div>
+      </div>
+      <p>Viajar sempre fez parte da minha história. Já conheci 47 países, morei por um período na Austrália e, ao longo dos anos, transformei essa experiência em uma forma de cuidar das viagens de outras pessoas. Sou engenheira civil de formação e atuei por mais de 10 anos na área, levando comigo para o turismo características que fazem parte da minha essência: <strong>organização, responsabilidade e planejamento</strong>.</p>
+      <p>À frente da TZ Viagens Uliane Martinez, meu propósito é criar viagens internacionais impecáveis e, ao mesmo tempo, <strong>devolver tempo ao meu cliente</strong>. Eu cuido da organização, das escolhas e dos detalhes para que ele não precise passar horas pesquisando, comparando e resolvendo cada etapa da viagem.</p>
+      <p>Ao longo dessa trajetória, fui reconhecida como <strong>Destaque Excelência da TZ Viagens por dois anos consecutivos</strong>, estando entre as agências de maior destaque da rede.</p>
+      <p>Mas, para mim, o melhor resultado continua sendo outro: ver um planejamento que começou em uma conversa se transformar em uma experiência impecável do outro lado do mundo.</p>
+      <p class="about-quote">Eu planejo e organizo. Seu tempo fica livre.</p>
+      <!-- ===== fim do texto ===== -->
+      <div class="sign">Uliane Martinez</div>
+      <div class="pillars">
+        <span>Consultora TZ Viagens</span>
+        <span>Criadora do Protocolo CORE™</span>
+        <span>47 países</span>
+        <span>Nacional e internacional</span>
+        <span>Europa</span>
+        <span>Oriente e Ásia</span>
+        <span>Circuitos com guia</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="insta" id="pelo-mundo">
+  <div class="wrap">
+    <div class="insta-title">
+      <span class="eyebrow">Uliane pelo mundo</span>
+      <h2>Eu indico o que eu <em class="r">vivi</em></h2>
+      <p>Os destinos que eu recomendo, eu conheço de perto. Acompanhe algumas das minhas viagens direto do meu Instagram.</p>
+    </div>
+    <div class="insta-head">
+      <div class="insta-handle">
+        <div class="insta-avatar"><div><img src="assets/uliane-avatar.jpg" alt="" onerror="this.remove()">U</div></div>
+        <div>
+          <h3>@tz.ulianemartinez</h3>
+          <p>Bastidores, dicas de destino e oportunidades que saem primeiro por lá.</p>
+        </div>
+      </div>
+      <a href="https://www.instagram.com/tz.ulianemartinez/" target="_blank" rel="noopener" class="btn btn-red">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        Seguir no Instagram</a>
+    </div>
+    <div class="carousel">
+      <button class="car-btn prev" aria-label="Anterior">‹</button>
+      <div class="ig-track" id="igTrack"></div>
+      <button class="car-btn next" aria-label="Próximo">›</button>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="testi" id="depoimentos">
+  <div class="wrap">
+    <div class="testi-head">
+      <div>
+        <span class="eyebrow">Quem já viajou comigo</span>
+        <h2 style="margin-top:12px">Histórias que <em class="r">voltaram</em> com a gente</h2>
+      </div>
+      <div class="testi-side">
+        <p class="lead">O que os clientes contam depois de viver a viagem que planejamos juntos.</p>
+        <a href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MDk5NDU3MTA5MTkwOTA2" target="_blank" rel="noopener" class="btn btn-ghost">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          Ver todos os feedbacks no Instagram</a>
+      </div>
+    </div>
+    <div class="testi-grid" id="testiGrid"></div>
+  </div>
+</section>
+
+<!-- FORMULÁRIO DE QUALIFICAÇÃO -->
+<section class="cta-sec" id="planejar">
+  <div class="wrap cta-grid">
+    <div>
+      <span class="eyebrow">Planeje comigo</span>
+      <h2>Me conta sua viagem dos sonhos em 1 minuto</h2>
+      <p class="lead">Esta é a primeira etapa do Protocolo CORE™, a <strong>Compreensão</strong>. Com essas respostas eu já chego com opções reais, dentro do seu investimento. Você recebe tudo direto no WhatsApp.</p>
+      <ul class="cta-list">
+        <li>Cotação personalizada, sem compromisso</li>
+        <li>Opções dentro da faixa que você escolher</li>
+        <li>Condições de parcelamento em até 10x</li>
+      </ul>
+    </div>
+
+    <form id="leadForm" novalidate>
+      <div class="progress"><span class="on"></span><span></span><span></span><span></span></div>
+
+      <div class="fstep on" data-step="1">
+        <h3>Qual viagem chamou sua atenção?</h3>
+        <p>Pode escolher uma das experiências ou pedir um roteiro sob medida.</p>
+        <div class="opts" id="destOpts"></div>
+      </div>
+
+      <div class="fstep" data-step="2">
+        <h3>Quanto pretende investir por pessoa?</h3>
+        <p>Isso me ajuda a indicar as melhores opções sem perder seu tempo.</p>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="faixa" value="Até R$ 7 mil por pessoa"><span>Até R$ 7 mil<small>por pessoa</small></span></label>
+          <label class="opt"><input type="radio" name="faixa" value="R$ 7 a 15 mil por pessoa"><span>R$ 7 a 15 mil<small>por pessoa</small></span></label>
+          <label class="opt"><input type="radio" name="faixa" value="R$ 15 a 20 mil por pessoa"><span>R$ 15 a 20 mil<small>por pessoa</small></span></label>
+          <label class="opt"><input type="radio" name="faixa" value="Acima de R$ 20 mil por pessoa"><span>Acima de R$ 20 mil<small>por pessoa</small></span></label>
+        </div>
+      </div>
+
+      <div class="fstep" data-step="3">
+        <h3>Quem vai e quando?</h3>
+        <p>Se tiver crianças, a idade faz diferença na cotação.</p>
+        <div class="opts" style="margin-bottom:14px">
+          <label class="opt"><input type="radio" name="grupo" value="Sozinho(a)"><span>Sozinho(a)</span></label>
+          <label class="opt"><input type="radio" name="grupo" value="Casal"><span>Casal</span></label>
+          <label class="opt"><input type="radio" name="grupo" value="Família com crianças"><span>Família com crianças</span></label>
+          <label class="opt"><input type="radio" name="grupo" value="Grupo de amigos"><span>Grupo de amigos</span></label>
+        </div>
+        <div class="field"><label for="quando">Quando pretende viajar?</label>
+          <select id="quando" name="quando">
+            <option value="">Selecione</option>
+            <option>Nos próximos 3 meses</option>
+            <option>De 3 a 6 meses</option>
+            <option>De 6 a 12 meses</option>
+            <option>Ainda estou decidindo</option>
+          </select></div>
+        <div class="field"><label for="obs">Detalhes (opcional)</label>
+          <input id="obs" name="obs" placeholder="Ex.: 2 adultos e 2 crianças de 5 e 8 anos"></div>
+      </div>
+
+      <div class="fstep" data-step="4">
+        <h3>Para onde eu envio sua proposta?</h3>
+        <p>Vou te chamar no WhatsApp com as opções.</p>
+        <div class="field"><label for="nome">Seu nome</label><input id="nome" name="nome" autocomplete="name" required></div>
+        <div class="field"><label for="whats">WhatsApp com DDD</label><input id="whats" name="whats" type="tel" inputmode="tel" autocomplete="tel" placeholder="(27) 99999-9999" required></div>
+      </div>
+
+      <div class="err" id="err"></div>
+      <div class="fnav">
+        <button type="button" class="back" id="backBtn" style="visibility:hidden">← Voltar</button>
+        <button type="button" class="btn btn-red" id="nextBtn">Continuar</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="duvidas">
+  <div class="wrap faq-grid">
+    <div>
+      <span class="eyebrow">Dúvidas frequentes</span>
+      <h2 style="margin-top:12px">Antes de <em class="r">fazer as malas</em></h2>
+      <p class="lead" style="margin-top:16px">Não encontrou sua pergunta? <a href="#planejar" style="color:var(--red);font-weight:700">Fale comigo</a>.</p>
+    </div>
+    <div>
+      <details open><summary>A faixa de investimento já inclui o aéreo?</summary><p>Sim. Todos os roteiros desta página já consideram o aéreo, a hospedagem e o café da manhã, e alguns incluem também circuito com guia, passeios e refeições. Na proposta eu detalho exatamente o que está incluso e o que é à parte.</p></details>
+      <details><summary>Como funciona o pagamento?</summary><p>Trabalho com parcelamento em até 10x no cartão, conforme o fornecedor de cada viagem. Na proposta eu mostro as condições disponíveis para a sua data.</p></details>
+      <details><summary>O que é um circuito com guia?</summary><p>É um roteiro em grupo, com guia acompanhando os deslocamentos e os passeios. É a forma mais tranquila de conhecer destinos como Jalapão, Turquia e Egito, sem se preocupar com logística.</p></details>
+      <details><summary>Os valores podem mudar?</summary><p>Sim. Tarifas variam conforme câmbio, data e disponibilidade. Por isso eu confiro tudo em tempo real antes de te enviar a proposta.</p></details>
+      <details><summary>Vocês ajudam com documentação e vistos?</summary><p>Eu te oriento sobre passaporte, vistos, vacinas e taxas locais de cada destino, para você viajar tranquilo.</p></details>
+      <details><summary>Consigo montar um roteiro que não está aqui?</summary><p>Claro. Essas são algumas experiências que eu indico, mas monto viagens sob medida para qualquer destino.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-logo"><img src="assets/logo-tz.png" alt="TZ Viagens"></div>
+      <div>
+        <strong style="color:#fff;display:block">Uliane Martinez · Consultora TZ Viagens</strong>
+        <a href="https://www.instagram.com/tz.ulianemartinez/" target="_blank" rel="noopener">@tz.ulianemartinez</a>
+      </div>
+      <a href="#planejar" class="btn btn-white">Planejar minha viagem</a>
+    </div>
+    <p class="disclaimer">As faixas de investimento são estimativas por pessoa em acomodação dupla e servem como referência. Valores, condições e roteiros estão sujeitos a câmbio, alteração e disponibilidade no momento da reserva. Taxas locais e serviços não mencionados são cobrados à parte.</p>
+  </div>
+</footer>
+
+<a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>
+</a>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal-box"><button class="modal-close" id="modalClose" aria-label="Fechar">×</button><div id="modalContent"></div></div>
+</div>
+
+<script>
+/* =====================================================================
+   CONFIGURAÇÃO: edite aqui
+   ===================================================================== */
+const WHATSAPP = "5527996940606"; // WhatsApp da Uliane (DDI+DDD, só dígitos)
+
+/* Cada viagem:
+   - min / max: faixa de investimento POR PESSOA (usada no filtro e no card)
+   - video: cole o link quando tiver. Aceita YouTube, Instagram (reel/post), Vimeo ou arquivo .mp4
+   - cover: imagem de capa (opcional). Ex.: "assets/turquia.jpg"
+   - keyword: palavra que a pessoa manda no WhatsApp */
+const VIAGENS = [
+  {
+    id:"noronha", keyword:"NORONHA", nome:"Fernando de Noronha", local:"Pernambuco · Brasil",
+    cats:["nacional"], tags:["Brasil","Aéreo incluso"],
+    duracao:"5 dias", quando:"Saídas sob consulta",
+    desc:"Aquele mar que parece filtro, mergulho com vida marinha e um pôr do sol que fica na memória. Um dos destinos mais desejados do Brasil.",
+    inclui:["Aéreo","Hospedagem","Café da manhã"],
+    dica:"Em Noronha existem a Taxa de Preservação Ambiental e o ingresso do Parque Nacional, pagos à parte. Eu te passo tudo calculado para não ter surpresa.",
+    min:4000, max:7000, video:"assets/video-noronha.mp4", cover:"assets/capa-noronha.jpg", vertical:true, grad:"linear-gradient(135deg,#065f46,#10b981 55%,#7dd3fc)"
+  },
+  {
+    id:"jalapao", keyword:"JALAPÃO", nome:"Jalapão", local:"Tocantins · Brasil",
+    cats:["nacional","guia"], tags:["Brasil","Circuito com guia"],
+    duracao:"7 dias", quando:"Saídas sob consulta",
+    desc:"Fervedouros onde você flutua, dunas douradas, cachoeiras e o pôr do sol na Serra do Espírito Santo. Aventura com tudo organizado.",
+    inclui:["Aéreo","Circuito com guia","Hospedagem","Pensão completa","Passeios"],
+    dica:"A melhor época é a seca, de maio a setembro: estradas melhores e águas mais cristalinas. Com pensão completa e guia, você só se preocupa em aproveitar.",
+    min:4000, max:6000, video:"assets/video-jalapao.mp4", cover:"assets/capa-jalapao.jpg", vertical:true, grad:"linear-gradient(135deg,#92400e,#f59e0b 55%,#fde68a)"
+  },
+  {
+    id:"italia-suica", keyword:"ITÁLIA", nome:"Itália e Suíça", local:"Europa · 2 países",
+    cats:["internacional","europa"], tags:["Europa","Aéreo incluso"],
+    duracao:"12 dias", quando:"Saídas sob consulta",
+    desc:"Cidades históricas, a melhor gastronomia do mundo e as paisagens dos Alpes suíços em uma única viagem.",
+    inclui:["Aéreo","Hospedagem","Café da manhã"],
+    dica:"Os trens entre a Itália e a Suíça passam por paisagens incríveis nos Alpes. Eu organizo os trechos para você aproveitar o caminho também.",
+    min:15000, max:20000, video:"assets/video-italia-suica.mp4", cover:"assets/capa-italia-suica.jpg", vertical:true, grad:"linear-gradient(135deg,#14532d,#16a34a 45%,#dc2626)"
+  },
+  {
+    id:"londres-paris", keyword:"LONDRES", nome:"Londres e Paris", local:"Europa · 2 países",
+    cats:["internacional","europa"], tags:["Europa","Aéreo incluso"],
+    duracao:"8 dias", quando:"Saídas sob consulta",
+    desc:"Big Ben, museus, a Torre Eiffel e cafés charmosos. Duas das capitais mais icônicas do mundo, na mesma viagem.",
+    inclui:["Aéreo","Hospedagem","Café da manhã"],
+    dica:"O trem pelo Eurotúnel liga Londres a Paris em pouco mais de 2 horas, de centro a centro. Eu encaixo o trajeto para você não perder um dia em deslocamento.",
+    min:14000, max:17000, video:"assets/video-londres-paris.mp4", cover:"assets/capa-londres-paris.jpg", vertical:true, grad:"linear-gradient(135deg,#1e3a8a,#475569 55%,#e11d48)"
+  },
+  {
+    id:"espanha-portugal", keyword:"ESPANHA", nome:"Espanha e Portugal", local:"Península Ibérica",
+    cats:["internacional","europa"], tags:["Europa","15 dias"],
+    duracao:"15 dias", quando:"Saídas sob consulta",
+    desc:"Arquitetura, praias, vinhos e a cultura ibérica. Duas semanas para viver a Espanha e Portugal sem pressa.",
+    inclui:["Aéreo","Hospedagem","Café da manhã"],
+    dica:"Quinze dias permitem ir além das capitais. Eu te ajudo a escolher as cidades e a ordem que fazem mais sentido para os voos de ida e volta.",
+    min:15000, max:20000, video:"assets/video-espanha-portugal.mp4", cover:"assets/capa-espanha-portugal.jpg", vertical:true, grad:"linear-gradient(135deg,#991b1b,#ea580c 55%,#facc15)"
+  },
+  {
+    id:"turquia", keyword:"TURQUIA", nome:"Turquia", local:"Istambul · Capadócia · Pamukkale",
+    cats:["internacional","oriente","guia"], tags:["Internacional","Circuito com guia"],
+    duracao:"10 dias", quando:"Saídas sob consulta",
+    desc:"Dos bazares de Istambul às paisagens da Capadócia e aos terraços brancos de Pamukkale, com guia do começo ao fim.",
+    inclui:["Aéreo","Circuito com guia","Hospedagem","Café da manhã","Passeios"],
+    dica:"O voo de balão na Capadócia depende do clima. Eu sempre indico marcar para a primeira manhã na região, assim sobra tempo para remarcar se precisar.",
+    min:10000, max:15000, video:"assets/video-turquia.mp4", cover:"assets/capa-turquia.jpg", vertical:true, grad:"linear-gradient(135deg,#7b1e1e,#c2410c 55%,#f59e0b)"
+  },
+  {
+    id:"egito-dubai", keyword:"EGITO", nome:"Egito e Dubai", local:"Cairo · Nilo · Dubai",
+    cats:["internacional","oriente","guia"], tags:["Internacional","Circuito com guia"],
+    duracao:"11 dias", quando:"Saídas sob consulta",
+    desc:"As pirâmides e os templos milenares do Egito combinados com a modernidade e o luxo de Dubai.",
+    inclui:["Aéreo","Circuito com guia","Hospedagem","Café da manhã","Passeios"],
+    dica:"O Egito exige visto para brasileiros, e eu te oriento em todo o processo. No circuito com guia você entende a história de cada templo, e isso muda a viagem.",
+    min:10000, max:15000, video:"assets/video-egito-dubai.mp4", cover:"assets/capa-egito-dubai.jpg", vertical:true, grad:"linear-gradient(135deg,#78350f,#d97706 55%,#0ea5e9)"
+  },
+  {
+    id:"sudeste-asiatico", keyword:"ÁSIA", nome:"Sudeste Asiático", local:"Ásia",
+    cats:["internacional","oriente"], tags:["Internacional","20 dias"],
+    duracao:"20 dias", quando:"Saídas sob consulta",
+    desc:"Templos, praias de água cristalina, mercados de rua e uma das culinárias mais ricas do mundo. Uma viagem para viver com calma.",
+    inclui:["Aéreo","Hospedagem","Café da manhã"],
+    dica:"Cada região do Sudeste Asiático tem sua própria estação de chuvas. Eu monto o roteiro de acordo com a sua data, para você pegar o melhor clima em cada parada.",
+    min:20000, max:25000, video:"assets/video-sudeste-asiatico.mp4", cover:"assets/capa-sudeste-asiatico.jpg", vertical:true, grad:"linear-gradient(135deg,#064e3b,#0d9488 55%,#fbbf24)"
+  },
+  {
+    id:"japao", keyword:"JAPÃO", nome:"Japão", local:"Ásia",
+    cats:["internacional","oriente"], tags:["Internacional","Aéreo incluso"],
+    duracao:"10 dias", quando:"Saídas sob consulta",
+    desc:"Templos e tradição lado a lado com a tecnologia das grandes cidades. Um destino que surpreende em cada detalhe.",
+    inclui:["Aéreo","Hospedagem","Café da manhã"],
+    dica:"Primavera, com as cerejeiras, e outono, com as folhas vermelhas, são as épocas mais disputadas. Vale reservar com antecedência, e eu te ajudo com a logística dos trens.",
+    min:20000, max:25000, video:"assets/video-japao.mp4", cover:"assets/capa-japao.jpg", vertical:true, grad:"linear-gradient(135deg,#831843,#e11d48 55%,#fbcfe8)"
+  }
+];
+
+/* Publicações do Instagram exibidas em "Uliane pelo mundo": cole o link de cada post */
+/* Depoimentos de clientes. Para cada um, preencha o que tiver:
+   - nome: nome do cliente (ex.: "Mariana e Pedro")
+   - viagem: destino e ano (ex.: "Turquia · 2025")
+   - texto: o depoimento
+   - foto: foto do cliente, opcional (ex.: "assets/dep-mariana.jpg")
+   - print: imagem de print do WhatsApp/Instagram, opcional (ex.: "assets/print-1.jpg")
+   - video: link de vídeo do cliente, opcional (YouTube, Reels, .mp4)
+   Depoimentos sem nome e sem texto aparecem como espaço reservado. */
+const DEPOIMENTOS = [
+  {nome:"", viagem:"", texto:"", foto:"assets/depoimento-1.jpg", print:"", video:"assets/depoimento-1.mp4", vertical:true},
+  {nome:"", viagem:"", texto:"", foto:"assets/depoimento-2.jpg", print:"", video:"assets/depoimento-2.mp4", vertical:true}
+  // para adicionar mais, copie uma linha acima e preencha
+];
+
+const INSTAGRAM = [
+  "https://www.instagram.com/p/CW0ejLTlC9C/",
+  "https://www.instagram.com/p/CW9FQGMFy9y/",
+  "https://www.instagram.com/p/CV_BHJ4ltuR/",
+  "https://www.instagram.com/p/CVQHm7LFDrK/",
+  "https://www.instagram.com/p/CT5eiYSlpdt/",
+  "https://www.instagram.com/p/CTDZTZjl8K-/"
+];
+/* ===================================================================== */
+
+const IG_URL = "https://www.instagram.com/tz.ulianemartinez/";
+const brl = n => "R$ " + (n>=1000 ? (n/1000).toLocaleString("pt-BR",{maximumFractionDigits:1})+" mil" : n.toLocaleString("pt-BR"));
+const wa = msg => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
+const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ico = {
+  cal:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+  clock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+  play:'<svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg>'
+};
+
+document.getElementById("waFloat").href = wa("Olá, Uliane! Vim pelo site e quero planejar uma viagem.");
+
+/* Cards */
+const grid = document.getElementById("grid");
+grid.innerHTML = VIAGENS.map(v => `
+  <article class="card reveal" data-id="${v.id}" data-min="${v.min}" data-max="${v.max}" data-cats="${v.cats.join(" ")}">
+    <div class="media ${v.video?"has-video":""}" style="background:${v.grad}" data-video="${esc(v.video)}" data-vertical="${v.vertical?1:""}" data-nome="${esc(v.nome)}" tabindex="0" role="button" aria-label="Assistir vídeo: ${esc(v.nome)}">
+      ${/\.(mp4|webm|mov)(\?|$)/i.test(v.video)
+        ? `<video class="cover auto" src="${esc(v.video)}" ${v.cover?`poster="${esc(v.cover)}"`:""} muted loop playsinline preload="none" aria-hidden="true"></video>`
+        : v.cover ? `<img class="cover" src="${esc(v.cover)}" alt="" loading="lazy" onerror="this.remove()">` : ""}
+      <div class="tagrow">${v.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>
+      ${v.video ? `<span class="expand" title="Ver em tela cheia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></span>`
+                : `<span class="play soon"><i>${ico.play}</i>Vídeo em breve</span>`}
+      <div class="media-title"><small>${esc(v.local)}</small><h3>${esc(v.nome)}</h3></div>
+    </div>
+    <div class="card-body">
+      <div class="meta"><span>${ico.clock}${esc(v.duracao)}</span><span>${ico.cal}${esc(v.quando)}</span></div>
+      <p class="desc">${esc(v.desc)}</p>
+      <ul class="incl">${v.inclui.map(i=>`<li>${esc(i)}</li>`).join("")}</ul>
+      <div class="tip"><b>O olhar da Uliane</b>${esc(v.dica)}</div>
+      <div class="invest">
+        <div><small>Investimento por pessoa</small><strong>${brl(v.min)} a ${brl(v.max)}</strong></div>
+        <a href="#planejar" class="btn btn-red" data-pick="${v.id}">Quero essa viagem</a>
+      </div>
+    </div>
+  </article>`).join("");
+
+/* Vídeos dos cards tocam sozinhos (sem som) quando aparecem na tela */
+const autoVids = grid.querySelectorAll("video.auto");
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
+  const vio = new IntersectionObserver(es=>es.forEach(en=>{
+    const v = en.target;
+    if(en.isIntersecting){ v.preload = "auto"; const p = v.play(); if(p) p.catch(()=>{}); }
+    else v.pause();
+  }),{threshold:.25});
+  autoVids.forEach(v=>vio.observe(v));
+}
+
+/* Filtros: faixa + categoria */
+let range = [0,999999], cat = "all";
+function applyFilters(){
+  let shown = 0;
+  grid.querySelectorAll(".card").forEach(c=>{
+    const okR = +c.dataset.min < range[1] && +c.dataset.max > range[0];
+    const okC = cat==="all" || c.dataset.cats.split(" ").includes(cat);
+    c.classList.toggle("hide", !(okR && okC));
+    if(okR && okC){ shown++; c.classList.add("in"); }
+  });
+  document.getElementById("empty").style.display = shown ? "none" : "block";
+}
+document.getElementById("chips").addEventListener("click", e=>{
+  const b = e.target.closest(".chip"); if(!b) return;
+  document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active", x===b));
+  range = [+b.dataset.min, +b.dataset.max];
+  applyFilters();
+  // pré-seleciona a faixa no formulário
+  const label = b.childNodes[0].textContent.trim();
+  document.querySelectorAll('input[name="faixa"]').forEach(r=>{ if(r.value.startsWith(label)) r.checked = true; });
+  document.getElementById("experiencias").scrollIntoView({behavior:"smooth"});
+});
+document.getElementById("filters").addEventListener("click", e=>{
+  const b = e.target.closest(".filter"); if(!b) return;
+  document.querySelectorAll(".filter").forEach(x=>x.classList.toggle("active", x===b));
+  cat = b.dataset.cat; applyFilters();
+});
+
+/* Vídeo */
+const modal = document.getElementById("modal"), mc = document.getElementById("modalContent");
+function embed(url){
+  let m;
+  if((m = url.match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/))) return {src:`https://www.youtube.com/embed/${m[1]}?autoplay=1&rel=0`, vertical:/shorts\//.test(url)};
+  if((m = url.match(/instagram\.com\/(?:reel|reels|p|tv)\/([\w-]+)/))) return {src:`https://www.instagram.com/p/${m[1]}/embed`, vertical:true};
+  if((m = url.match(/vimeo\.com\/(\d+)/))) return {src:`https://player.vimeo.com/video/${m[1]}?autoplay=1`};
+  return {file:url, vertical:false};
+}
+function openVideo(el){
+  const url = el.dataset.video;
+  if(!url){
+    const v = VIAGENS.find(x=>x.nome===el.dataset.nome);
+    mc.innerHTML = `<div class="modal-soon"><h3>Vídeo em breve</h3><p>Enquanto isso, me chama que eu te mando fotos e o roteiro completo de ${esc(el.dataset.nome)}.</p>
+      <a class="btn btn-red" target="_blank" rel="noopener" href="${wa(`Olá, Uliane! Quero saber mais sobre ${v.nome} (${v.keyword}).`)}">Pedir roteiro no WhatsApp</a></div>`;
+  } else {
+    const e = embed(url); if(el.dataset.vertical) e.vertical = true;
+    mc.innerHTML = `<div class="vid ${e.vertical?"vertical":""}">${e.file
+      ? `<video src="${esc(e.file)}" controls autoplay muted loop playsinline></video>`
+      : `<iframe src="${e.src}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`}</div>`;
+  }
+  modal.classList.add("on");
+}
+function closeModal(){ modal.classList.remove("on"); mc.innerHTML=""; }
+grid.addEventListener("click", e=>{ const m = e.target.closest(".media"); if(m) openVideo(m); });
+grid.addEventListener("keydown", e=>{ const m = e.target.closest(".media"); if(m && (e.key==="Enter"||e.key===" ")){ e.preventDefault(); openVideo(m);} });
+document.getElementById("modalClose").onclick = closeModal;
+modal.addEventListener("click", e=>{ if(e.target===modal) closeModal(); });
+document.addEventListener("keydown", e=>{ if(e.key==="Escape") closeModal(); });
+
+/* Instagram: incorporador oficial, carregado só quando a seção se aproxima */
+const igTrack = document.getElementById("igTrack");
+igTrack.innerHTML = INSTAGRAM.map(u=>{
+  const m = u.match(/instagram\.com\/(?:p|reel|reels|tv)\/([\w-]+)/); if(!m) return "";
+  const link = `https://www.instagram.com/p/${m[1]}/`;
+  return `<div class="ig-item"><div class="ig-loading"><div>Carregando publicação…<a href="${link}" target="_blank" rel="noopener">Ver no Instagram</a></div></div>
+    <blockquote class="instagram-media" data-instgrm-permalink="${link}?utm_source=ig_embed" data-instgrm-version="14"><a href="${link}" target="_blank" rel="noopener"></a></blockquote></div>`;
+}).join("");
+const igIO = new IntersectionObserver(es=>{
+  if(!es.some(e=>e.isIntersecting)) return; igIO.disconnect();
+  const sc = document.createElement("script"); sc.async = true; sc.src = "https://www.instagram.com/embed.js";
+  sc.onload = ()=> window.instgrm && window.instgrm.Embeds.process();
+  document.body.appendChild(sc);
+},{rootMargin:"600px"});
+igIO.observe(igTrack);
+/* Rolagem automática contínua (pausa ao passar o mouse ou tocar) */
+igTrack.innerHTML += igTrack.innerHTML;            // duplica para o loop ficar contínuo
+const IG_SPEED = 0.5;                               // px por quadro: aumente para rolar mais rápido
+let igPause = false, igPos = 0, igResume;
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const pauseFor = ms => { igPause = true; clearTimeout(igResume); if(ms) igResume = setTimeout(()=>{ igPause = false; igPos = igTrack.scrollLeft; }, ms); };
+igTrack.addEventListener("mouseenter", ()=>pauseFor(0));
+igTrack.addEventListener("mouseleave", ()=>pauseFor(800));
+igTrack.addEventListener("touchstart", ()=>pauseFor(0), {passive:true});
+igTrack.addEventListener("touchend", ()=>pauseFor(3000));
+(function loop(){
+  const half = igTrack.scrollWidth / 2;
+  if(!igPause && !reduce && half > igTrack.clientWidth){
+    igPos += IG_SPEED;
+    if(igPos >= half) igPos -= half;
+    igTrack.scrollLeft = igPos;
+  } else if(igPause){ igPos = igTrack.scrollLeft; }
+  requestAnimationFrame(loop);
+})();
+document.querySelectorAll(".car-btn").forEach(b=>b.onclick=()=>{
+  pauseFor(2500);
+  const half = igTrack.scrollWidth / 2;
+  let x = igTrack.scrollLeft + (b.classList.contains("next")?1:-1)*360;
+  if(x < 0) x += half; if(x >= half) x -= half;
+  igTrack.scrollTo({left:x, behavior:"smooth"});
+});
+
+/* Depoimentos */
+const testiGrid = document.getElementById("testiGrid");
+testiGrid.innerHTML = DEPOIMENTOS.map((d,i)=>{
+  const vazio = !d.nome && !d.texto && !d.print && !d.video;
+  if(vazio) return `<article class="testi-card empty-slot reveal">
+      <span class="testi-trip">Destino · ano</span>
+      <p class="testi-text">Espaço para o depoimento do cliente. Preencha em DEPOIMENTOS, no script da página.</p>
+      <div class="testi-who"><div class="testi-avatar">?</div><div><strong>Nome do cliente</strong><small>Cliente TZ Viagens</small></div></div>
+    </article>`;
+  const ini = (d.nome||"C").trim().charAt(0).toUpperCase();
+  return `<article class="testi-card reveal">
+      ${d.viagem?`<span class="testi-trip">${esc(d.viagem)}</span>`:""}
+      ${d.video?`<div class="testi-video ${d.vertical?"tall":""}" data-src="${esc(d.video)}" data-vertical="${d.vertical?1:""}" role="button" tabindex="0" aria-label="Assistir depoimento">${d.foto?`<img src="${esc(d.foto)}" alt="" onerror="this.remove()">`:""}<span><i>${ico.play}</i>Assistir depoimento</span></div>`:""}
+      ${d.texto?`<p class="testi-text">${esc(d.texto)}</p>`:""}
+      ${d.print?`<div class="testi-print" data-img="${esc(d.print)}"><img src="${esc(d.print)}" alt="Feedback de ${esc(d.nome)}" loading="lazy"></div>`:""}
+      <div class="testi-who"><div class="testi-avatar">${ini}${d.foto?`<img src="${esc(d.foto)}" alt="" onerror="this.remove()">`:""}</div>
+        <div><strong>${esc(d.nome||"Cliente")}</strong><small>Cliente TZ Viagens</small></div></div>
+    </article>`;
+}).join("");
+function openTesti(t){
+  const v = t.closest(".testi-video"), pr = t.closest(".testi-print");
+  if(v){ const e = embed(v.dataset.src); if(v.dataset.vertical) e.vertical = true;
+    mc.innerHTML = `<div class="vid ${e.vertical?"vertical":""}">${e.file?`<video src="${esc(e.file)}" controls autoplay playsinline></video>`:`<iframe src="${e.src}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`}</div>`;
+    modal.classList.add("on"); }
+  else if(pr){ mc.innerHTML = `<img class="zoom" src="${esc(pr.dataset.img)}" alt="">`; modal.classList.add("on"); }
+}
+testiGrid.addEventListener("click", e=>openTesti(e.target));
+testiGrid.addEventListener("keydown", e=>{ if(e.key==="Enter") openTesti(e.target); });
+
+/* Faixa de destinos */
+const dests = ["Fernando de Noronha","Jalapão","Itália","Suíça","Londres","Paris","Espanha","Portugal","Turquia","Egito","Dubai","Sudeste Asiático","Japão"];
+const tk = dests.map(d=>`<span>${d}</span>`).join("");
+document.getElementById("tickerIn").innerHTML = tk + tk;
+
+/* Formulário em etapas */
+const destOpts = document.getElementById("destOpts");
+destOpts.innerHTML = VIAGENS.map(v=>`<label class="opt"><input type="radio" name="destino" value="${esc(v.nome)}"><span>${esc(v.nome)}</span></label>`).join("")
+  + `<label class="opt"><input type="radio" name="destino" value="Roteiro sob medida"><span>Outro destino<small>roteiro sob medida</small></span></label>`;
+
+let step = 1; const total = 4;
+const form = document.getElementById("leadForm"), err = document.getElementById("err");
+const nextBtn = document.getElementById("nextBtn"), backBtn = document.getElementById("backBtn");
+function show(n){
+  step = n;
+  form.querySelectorAll(".fstep").forEach(s=>s.classList.toggle("on", +s.dataset.step===n));
+  form.querySelectorAll(".progress span").forEach((s,i)=>s.classList.toggle("on", i<n));
+  backBtn.style.visibility = n>1 ? "visible" : "hidden";
+  nextBtn.textContent = n===total ? "Enviar pelo WhatsApp" : "Continuar";
+  err.textContent = "";
+}
+const val = n => (form.querySelector(`[name="${n}"]:checked`)||form.elements[n]||{}).value || "";
+function validate(){
+  if(step===1 && !val("destino")) return "Escolha uma opção para continuar.";
+  if(step===2 && !val("faixa")) return "Escolha uma faixa de investimento.";
+  if(step===3 && !val("grupo")) return "Conte quem vai viajar.";
+  if(step===4){
+    if(form.nome.value.trim().length<2) return "Informe seu nome.";
+    if(form.whats.value.replace(/\D/g,"").length<10) return "Informe um WhatsApp válido com DDD.";
+  }
+  return "";
+}
+nextBtn.onclick = ()=>{
+  const e = validate(); if(e){ err.textContent = e; return; }
+  if(step<total) return show(step+1);
+  const v = VIAGENS.find(x=>x.nome===val("destino"));
+  const msg = [
+    `Olá, Uliane! Vim pelo site e quero planejar minha viagem.`,
+    ``,
+    `*Nome:* ${form.nome.value.trim()}`,
+    `*WhatsApp:* ${form.whats.value.trim()}`,
+    `*Viagem:* ${val("destino")}${v?` (${v.keyword})`:""}`,
+    `*Investimento:* ${val("faixa")}`,
+    `*Quem vai:* ${val("grupo")}`,
+    form.quando.value ? `*Quando:* ${form.quando.value}` : "",
+    form.obs.value.trim() ? `*Detalhes:* ${form.obs.value.trim()}` : ""
+  ].filter((l,i,a)=>l!=="" || i===1).join("\n");
+  window.open(wa(msg), "_blank");
+};
+backBtn.onclick = ()=> step>1 && show(step-1);
+form.addEventListener("keydown", e=>{ if(e.key==="Enter" && e.target.tagName==="INPUT"){ e.preventDefault(); nextBtn.click(); } });
+
+/* "Quero essa viagem" pré-preenche o destino */
+grid.addEventListener("click", e=>{
+  const b = e.target.closest("[data-pick]"); if(!b) return;
+  const v = VIAGENS.find(x=>x.id===b.dataset.pick);
+  const r = form.querySelector(`input[name="destino"][value="${CSS.escape(v.nome)}"]`);
+  if(r) r.checked = true;
+  show(val("faixa") ? 3 : 2);
+});
+
+/* Animação de entrada */
+const io = new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target);} }),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
