@@ -355,6 +355,23 @@ footer{background:var(--ink);color:#c9c9d1;padding:56px 0 32px;font-size:.9rem}
 }
 @media (prefers-reduced-motion:reduce){*,*::before{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
 </style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '3549698305202921');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=3549698305202921&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
 
@@ -821,6 +838,14 @@ const ico = {
 
 document.getElementById("waFloat").href = wa("Olá, Uliane! Vim pelo site e quero planejar uma viagem.");
 
+/* Meta Pixel: eventos de conversão */
+const px = (ev, data) => { try { if(window.fbq) fbq("track", ev, data || {}); } catch(e){} };
+document.getElementById("waFloat").addEventListener("click", ()=>px("Contact", {content_name:"Botão flutuante WhatsApp"}));
+document.addEventListener("click", e=>{
+  const a = e.target.closest('#modalContent a[href*="wa.me"]');
+  if(a) px("Contact", {content_name:"Pedir roteiro no WhatsApp"});
+});
+
 /* Cards */
 const grid = document.getElementById("grid");
 grid.innerHTML = VIAGENS.map(v => `
@@ -1033,6 +1058,7 @@ nextBtn.onclick = ()=>{
     form.quando.value ? `*Quando:* ${form.quando.value}` : "",
     form.obs.value.trim() ? `*Detalhes:* ${form.obs.value.trim()}` : ""
   ].filter((l,i,a)=>l!=="" || i===1).join("\n");
+  px("Lead", {content_name: val("destino"), content_category: val("faixa")});
   window.open(wa(msg), "_blank");
 };
 backBtn.onclick = ()=> step>1 && show(step-1);
